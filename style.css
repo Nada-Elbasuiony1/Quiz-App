@@ -1,0 +1,87 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+  --bg-main: rgb(4, 4, 46);
+  --text-card: rgb(48, 48, 102);
+  --bg-light: rgb(245, 247, 255);
+  --text-main: #34385a;
+  --text-secondary: #d2d2d8;
+  --success: #22c55e;
+  --error: #ef4444;
+  --btn-bg: #6366f1;
+  --btn-text: #ffffff;
+}
+
+body {
+  background-color: var(--bg-main);
+}
+
+.container {
+  background-color: var(--bg-light);
+  width: 600px;
+  padding: 30px;
+  margin: 100px auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.container h2 {
+  color: var(--text-card);
+  margin-bottom: 15px;
+}
+
+.container h3 {
+  color: var(--text-main);
+  margin: 25px 0 15px;
+}
+
+.container button {
+  width: 100%;
+  background-color: transparent;
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 6px;
+  text-align: left;
+  color: var(--text-card);
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid var(--text-secondary);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.container button:hover:not(:disabled) {
+  background-color: var(--btn-bg);
+  color: white;
+}
+
+button.correct {
+  background-color: var(--success);
+  color: white;
+  border: none;
+}
+
+button.error {
+  background-color: var(--error);
+  color: white;
+  border: none;
+}
+
+.container .next {
+  text-align: center;
+  width: 120px;
+  display: block;
+  margin: 25px auto;
+  background-color: var(--btn-bg);
+  color: white;
+  border: none;
+}
+
+.container button.hide {
+  display: none;
+}
